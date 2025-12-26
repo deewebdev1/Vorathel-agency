@@ -1,0 +1,1835 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Homepage</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link
+			href="https://fonts.googleapis.com/css2?family=Geist:wght@100;200;300;400;500;600;700;800&display=swap"
+			rel="stylesheet"
+		>
+		<link
+			href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@100;200;300;400;500;600;700;800&display=swap"
+			rel="stylesheet"
+		>
+		<link
+			href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&display=swap"
+			rel="stylesheet"
+		>
+		<link
+			href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+			rel="stylesheet"
+		>
+		
+		
+
+
+
+		<!-- Iconify Script for Icons -->
+<script src="https://code.iconify.design/3/3.1.0/iconify.min.js"></script>
+		<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+		<script src="https://code.iconify.design/iconify-icon/3.0.0/iconify-icon.min.js"></script>
+		<style type="text/tailwindcss">
+		@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+
+  --font-font-sans: var(--font-sans);
+  --font-font-heading: var(--font-heading);
+  --font-font-serif: var(--font-serif);
+  --font-font-mono: var(--font-mono);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
+  --tracking-tighter: calc(var(--tracking-normal) - 0.05em);
+  --tracking-tight: calc(var(--tracking-normal) - 0.025em);
+  --tracking-wide: calc(var(--tracking-normal) + 0.025em);
+  --tracking-wider: calc(var(--tracking-normal) + 0.05em);
+  --tracking-widest: calc(var(--tracking-normal) + 0.1em);
+  --tracking-normal: var(--tracking-normal);
+}
+
+		:root {
+			--background: #000000;
+			--foreground: #ffffff;
+			--primary: #0b8a42;
+			--primary-foreground: #ffffff;
+			--secondary: #66d688;
+			--secondary-foreground: #68ff6f;
+			--muted: #130f2e;
+			--muted-foreground: #94a3b8;
+			--accent: #2e1065;
+			--accent-foreground: #c4b5fd;
+			--destructive: #7f1d1d;
+			--card: #0a0616;
+			--card-foreground: #f8fafc;
+			--popover: #0a0616;
+			--popover-foreground: #f8fafc;
+			--border: #2e1065;
+			--input: #1e1b4b;
+			--ring: #7c3aed;
+			--sidebar: #000000;
+			--sidebar-foreground: #ffffff;
+			--sidebar-primary: #0b8a42;
+			--sidebar-primary-foreground: #ffffff;
+			--sidebar-accent: #1e1b4b;
+			--sidebar-accent-foreground: #e9d5ff;
+			--sidebar-border: #2e1065;
+			--sidebar-ring: #66d688 for focus glow;
+			--chart-1: #8b5cf6;
+			--chart-2: #3b82f6;
+			--chart-3: #14b8a6;
+			--chart-4: #ec4899;
+			--chart-5: #eab308;
+
+			--font-sans: "Geist";
+			--font-heading: "Space Grotesk";
+			--font-serif: "Playfair Display";
+			--font-mono: "JetBrains Mono";
+
+			--radius: 0.75rem;
+		}
+		
+		
+		.social-icons a {
+  font-size: 2.5rem;
+  color: #68ff6f; /* light green */
+  transition: 
+    transform 0.3s ease,
+    color 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #065A2D; /* dark green */
+  transform: translateY(-6px);
+}
+
+
+
+.orbit-line {
+  position: absolute;
+  inset: -3px;
+  border-radius: 9999px;
+  background: conic-gradient(
+    from 0deg,
+    transparent 70%,
+    #68ff6f,
+    transparent
+  );
+  animation: spin 3s linear infinite;
+  filter: blur(1px);
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+
+}
+
+
+html {
+  scroll-behavior: smooth;
+}
+		</style>
+	</head>
+	
+<!-- WhatsApp Floating Button + Popup -->
+<div class="fixed bottom-6 right-6 z-50 flex flex-col items-end gap-3">
+
+  <!-- Popup Message -->
+  <div id="wa-popup" class="wa-popup wa-bubble">
+    Chat with us for more info!
+  </div>
+
+  <!-- WhatsApp Button -->
+  <a
+    href="https://wa.me/2347073743543?text=Hello%20Vorathel%20Agency"
+    target="_blank"
+    class="wa-btn"
+    aria-label="Chat on WhatsApp"
+  >
+    <iconify-icon icon="mdi:whatsapp"></iconify-icon>
+  </a>
+
+</div>
+
+<style>
+  /* Popup bubble */
+  .wa-popup {
+    background: #ffffff;
+    color: #1f2937;
+    font-size: 14px;
+    padding: 10px 14px;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0,0,0,.15);
+    opacity: 0;
+    transform: translateY(12px) scale(0.9);
+    transition: all 0.6s ease;
+    pointer-events: none;
+    white-space: nowrap;
+  }
+
+  .wa-popup.show {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+
+  /* Bubble arrow */
+  .wa-bubble {
+    position: relative;
+  }
+
+  .wa-bubble::after {
+    content: "";
+    position: absolute;
+    bottom: -8px;
+    right: 18px;
+    width: 0;
+    height: 0;
+    border-left: 8px solid transparent;
+    border-right: 8px solid transparent;
+    border-top: 8px solid #ffffff;
+  }
+
+  /* WhatsApp button */
+  .wa-btn {
+    width: 56px;
+    height: 56px;
+    background: #25D366;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,.3);
+    transition: transform 0.3s ease;
+  }
+
+  .wa-btn:hover {
+    transform: scale(1.1);
+  }
+
+  .wa-btn iconify-icon {
+    color: white;
+    font-size: 30px;
+  }
+</style>
+
+
+<style>
+  .testimonial-card {
+    min-width: 320px;
+    max-width: 320px;
+    background: white;
+    padding: 28px;
+    border-radius: 24px;
+    position: relative;
+    transition: transform 0.5s ease;
+  }
+
+  .testimonial-card img {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 12px;
+  }
+
+  .testimonial-card h4 {
+    font-weight: 700;
+    color: #0b3d2e;
+  }
+
+  .testimonial-card .role {
+    font-size: 0.85rem;
+    color: #6b7280;
+    margin-bottom: 12px;
+  }
+
+  .testimonial-card .text {
+    font-size: 0.9rem;
+    color: #374151;
+    line-height: 1.6;
+  }
+
+  .stars {
+    display: flex;
+    gap: 4px;
+    margin-top: 14px;
+    color: #22c55e;
+  }
+
+  .testimonial-card.active {
+    transform: translateY(-12px) scale(1.03);
+  }
+
+  .testimonial-card.active::after {
+    content: "";
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 40%;
+    height: 3px;
+    background: #68ff6f;
+    box-shadow: 0 0 14px #68ff6f;
+    border-radius: 999px;
+  }
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+  .animate-marquee {
+  animation: marquee 10s linear infinite;
+}
+
+  
+  /* Subtle green outline for all cards */
+.testimonial-card {
+  border: 2px solid darkgreen;
+}
+
+/* Stronger glow for active card */
+.testimonial-card.active {
+  border-color: #68ff6f;
+  box-shadow: 0 12px 30px rgba(104, 255, 111, 0.25);
+}
+
+
+.testimonial-card {
+  box-sizing: border-box;
+}
+
+.animate-marquee {
+  transform: translate3d(0, 0, 0);
+  backface-visibility: hidden;
+  perspective: 1000px;
+}
+
+
+
+
+@media (max-width: 768px) {
+  .animate-marquee {
+    animation-duration: 6s !important;
+  }
+}
+
+
+.animate-marquee {
+  animation-play-state: running !important;
+  pointer-events: none;
+}
+
+
+.animate-marquee {
+  animation-timing-function: linear;
+  transform: translate3d(0, 0, 0);
+}
+
+
+
+
+@media (max-width: 768px) {
+  .testimonial-card {
+    min-width: 85vw;
+    max-width: 85vw;
+  }
+}
+</style>
+
+<style>
+/* Dropdown animation */
+.dropdown-content {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transform: translateY(-8px);
+  transition:
+    max-height 0.6s cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 0.4s ease,
+    transform 0.4s ease;
+}
+
+/* When open */
+.footer-dropdown.open .dropdown-content {
+  max-height: 500px; /* large enough for content */
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Chevron animation */
+.footer-dropdown iconify-icon {
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.footer-dropdown.open iconify-icon {
+  transform: rotate(180deg);
+}
+</style>
+
+<style>
+/* Mobile dropdown animation */
+.mobile-dropdown-content {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transform: translateY(-6px);
+  transition:
+    max-height 0.5s cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 0.3s ease,
+    transform 0.3s ease;
+}
+
+/* Open state */
+.mobile-dropdown.open .mobile-dropdown-content {
+  max-height: 300px;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Arrow rotation */
+.mobile-dropdown.open .mobile-dropdown-btn span:last-child {
+  transform: rotate(180deg);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.testimonial-scroll {
+  display: flex;
+  gap: 24px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  padding-bottom: 20px;
+}
+
+/* hide scrollbar (optional) */
+.testimonial-scroll::-webkit-scrollbar {
+  display: none;
+}
+.testimonial-scroll {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.testimonial-card {
+  flex: 0 0 320px;
+  scroll-snap-align: center;
+}
+
+
+
+.testimonial-scroll {
+  animation: auto-scroll 20s linear infinite;
+}
+
+@keyframes auto-scroll {
+  from {
+    scroll-left: 0;
+  }
+  to {
+    scroll-left: 100%;
+  }
+}
+
+
+
+
+
+/* Preloader wrapper with white background */
+#preloader-wrapper {
+  position: fixed;
+  inset: 0;
+  background-color: #ffffff; /* white overlay */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  transition: opacity 0.8s ease;
+}
+
+/* Rotating circle loader */
+.loader {
+  width: 40px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 2px solid #0b3d2e; /* dark green */
+  box-sizing: border-box;
+  position: relative;
+  transform-origin: left;
+  animation: rotate-loader 1s infinite linear;
+}
+
+.loader::before,
+.loader::after {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  margin: auto;
+  width: 50%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 2px solid #0b3d2e; /* dark green */
+  box-sizing: content-box;
+  transform-origin: 50% calc(100% - 4px);
+  animation: inherit;
+}
+
+.loader::after {
+  inset:auto 0 calc(100% + 2px);
+  animation-duration: 0.5s;
+  animation-direction: reverse;
+  transform-origin: 50% calc(200% - 2px);
+}
+
+/* Rotation keyframes */
+@keyframes rotate-loader{
+  100% { transform: rotate(1turn); }
+}
+
+/* Fade out wrapper */
+#preloader-wrapper.fade-out {
+  opacity: 0;
+  pointer-events: none;
+}
+</style>
+
+
+	<body>
+<div id="preloader-wrapper">
+  <div class="loader"></div>
+</div>
+
+		<div
+			class="min-h-screen bg-white text-foreground font-sans selection:bg-primary/30 overflow-x-hidden relative"
+		>
+<!-- Navbar -->
+<nav id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-transparent transition-all duration-300">
+  <div class="max-w-7xl mx-auto px-6 lg:px-12">
+    <div class="flex items-center justify-between h-20">
+
+      <!-- Logo -->
+      <div class="flex items-center gap-3">
+        <div class="size-40 flex items-center justify-center">
+<img
+  id="navbar-logo"
+  src="Vorathel2.png"
+  alt="Vorathel Logo"
+  class="h-full w-full object-contain transition-all duration-300"
+/>
+        </div>
+      </div>
+
+
+      <!-- Mobile Hamburger -->
+      <div class="lg:hidden">
+        <button id="mobile-menu-btn" class="flex flex-col justify-between w-8 h-6 p-1 focus:outline-none">
+          <span class="hamburger-bar block w-8 h-0.5 bg-[#68ff6f] rounded transition-all duration-300"></span>
+          <span class="hamburger-bar block w-6 h-0.5 bg-[#68ff6f] rounded transition-all duration-300"></span>
+          <span class="hamburger-bar block w-4 h-0.5 bg-[#68ff6f] rounded transition-all duration-300"></span>
+        </button>
+      </div>
+
+    </div>
+
+    <!-- Mobile menu (hidden by default) -->
+    <div
+  id="mobile-menu"
+  class="lg:hidden overflow-hidden max-h-0 opacity-0 transition-all duration-500 ease-in-out
+         bg-[#0b3d2e] text-white mt-3 rounded-xl shadow-lg"
+>
+<a href="#home" class="mobile-nav-link block text-sm font-medium text-white py-2 border-b border-white/10">
+  Home
+</a>
+<a href="#about" class="mobile-nav-link block text-sm font-medium text-white py-2 border-b border-white/10">
+  About Us
+</a>
+<a href="#services" class="mobile-nav-link block text-sm font-medium text-white py-2 border-b border-white/10">
+  Our Services 
+</a>
+
+<a href="#why" class="mobile-nav-link block text-sm font-medium text-white py-2 border-b border-white/10">
+  Why Choose Us
+</a>
+
+
+<a href="#testimonial" class="mobile-nav-link block text-sm font-medium text-white py-2 border-b border-white/10">
+  Our Clients Voices 
+</a>
+
+<a href="#faq" class="mobile-nav-link block text-sm font-medium text-white py-2 border-b border-white/10">
+  FAQs
+</a>
+
+<div class="space-y-2 mobile-dropdown">
+  <button
+    class="w-full flex justify-between items-center text-white py-2 mobile-dropdown-btn"
+    onclick="toggleMobileDropdown(this)"
+  >
+    <span>Solutions</span>
+    <span class="text-lg transition-transform duration-300">↓</span>
+  </button>
+
+  <div class="mobile-dropdown-content rounded-lg bg-[#0e4f3a] px-4 py-3 space-y-2">
+    <a href="#" class="block text-sm text-white/90">Web Development</a>
+        <a href="#" class="block text-sm text-white/90">Digital marketing</a>
+            <a href="#" class="block text-sm text-white/90">Video editing/Motion graphics</a>
+                <a href="#" class="block text-sm text-white/90">Web Development</a>
+    <a href="#" class="block text-sm text-white/90">Brand & Graphics Design</a>
+    <a href="#" class="block text-sm text-white/90">Social Media management</a>
+  </div>
+
+</div>
+
+
+<a
+  href="#consultation"
+  class="block mt-6 text-center font-semibold py-4 rounded-xl
+         bg-[#68ff6f] text-[#0b3d2e]
+         transition-colors duration-300
+
+         hover:bg-black hover:text-[#68ff6f]
+         active:bg-black active:text-[#68ff6f]
+         focus-visible:bg-black focus-visible:text-[#68ff6f]"
+>
+  Request a consultation
+</a>
+    </div>
+  </div>
+</nav>
+
+<style>
+  /* Hamburger animation */
+  .hamburger-open span:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+    width: 100%; /* Keep the first bar full width */
+  }
+  .hamburger-open span:nth-child(2) {
+    opacity: 0; /* middle bar disappears */
+  }
+  .hamburger-open span:nth-child(3) {
+    transform: rotate(-45deg) translate(5px, -5px);
+    width: 100%; /* Keep the third bar full width */
+  }
+  
+  
+  /* Button styles */
+    .whatsapp-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 1.25rem 2.5rem;
+      background: linear-gradient(90deg, #059669, #065A2D);
+      color: white;
+      font-weight: bold;
+      font-size: 1.125rem;
+      border-radius: 1rem;
+      box-shadow: 0 0 40px rgba(11,138,66,0.5);
+      text-decoration: none;
+      transition: all 0.3s ease;
+      transform: scale(1);
+    }
+
+    /* Hover effects */
+    .whatsapp-btn:hover {
+      box-shadow: 0 0 60px rgba(11,138,66,0.7);
+      animation: bounce 0.6s infinite alternate;
+      transform: scale(1.05);
+    }
+
+    /* Click effect */
+    .whatsapp-btn:active {
+      transform: scale(1.1);
+    }
+
+    /* Arrow icon slide */
+    .whatsapp-btn .iconify {
+      transition: transform 0.3s ease;
+    }
+    .whatsapp-btn:hover .iconify {
+      transform: translateX(8px);
+    }
+
+    /* Bounce animation */
+    @keyframes bounce {
+      0% { transform: translateY(0) scale(1.05); }
+      100% { transform: translateY(-5px) scale(1.05); }
+    }
+    
+    
+
+</style>
+
+<script>
+  const menuBtn = document.getElementById('mobile-menu-btn');
+  const mobileMenu = document.getElementById('mobile-menu');
+
+  menuBtn.addEventListener('click', () => {
+  mobileMenu.classList.toggle('max-h-[500px]');
+  mobileMenu.classList.toggle('opacity-100');
+  mobileMenu.classList.toggle('p-5');
+
+  menuBtn.classList.toggle('hamburger-open');
+});
+</script>
+
+<script>
+  const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+  mobileLinks.forEach(link => {
+    link.addEventListener('click', () => {
+      mobileMenu.classList.remove('max-h-[500px]');
+      mobileMenu.classList.remove('opacity-100');
+      mobileMenu.classList.remove('p-5');
+
+      menuBtn.classList.remove('hamburger-open');
+    });
+  });
+</script>
+
+
+
+			<section
+				id="home"
+				class="relative pt-32 pb-24 px-6 lg:px-12 min-h-screen flex items-center bg-gradient-to-br from-black via-[#0a1810] to-black overflow-hidden"
+			>
+				<div class="absolute inset-0 overflow-hidden pointer-events-none">
+					<div
+						class="absolute top-[10%] right-[10%] w-96 h-96 rounded-full bg-primary/20 blur-[120px] animate-pulse"
+					/>
+					<div
+						style="animation-delay: 1s;"
+						class="absolute bottom-[20%] left-[5%] w-80 h-80 rounded-full bg-secondary/30 blur-[100px] animate-pulse"
+					/>
+					<div
+						class="absolute top-[50%] left-[50%] -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] rounded-full bg-primary/10 blur-[150px]"
+					/>
+				</div>
+				<div
+					class="absolute inset-0 bg-[url(&#39;https://grainy-gradients.vercel.app/noise.svg&#39;)] opacity-10 pointer-events-none mix-blend-overlay"
+				/>
+				<div class="max-w-7xl mx-auto relative z-10">
+					<div class="max-w-4xl">
+						<div
+							class="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-primary/30 bg-primary/10 backdrop-blur-sm mb-8"
+						>
+							<span class="relative flex size-2"
+								><span
+									class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"
+								/><span class="relative inline-flex rounded-full size-2 bg-primary"/></span
+							><span class="text-xs font-medium tracking-wide text-primary uppercase"
+								>The Future of Digital Engineering</span
+							>
+						</div>
+						<h1 class="text-6xl lg:text-8xl font-bold leading-[1.05] font-heading text-white mb-6">
+							VORATHEL —<br>
+							Engineering
+							<br>
+							<span
+								class="bg-clip-text text-transparent bg-gradient-to-r from-primary via-secondary to-primary"
+								>Digital Excellence</span
+							>
+						</h1>
+						<p class="text-xl lg:text-2xl text-gray-300 leading-relaxed font-light mb-12 max-w-3xl">
+							We build intelligent systems, high-performance websites, and scalable digital
+							solutions for businesses ready to grow.
+						</p>
+						
+<!-- WhatsApp DM Button -->
+  <a href="https://wa.me/2347073743543?text=Hello%20Vorathel%20Agency" target="_blank" rel="noopener noreferrer" class="whatsapp-btn">
+    Get Started
+    <span class="iconify" data-icon="solar:arrow-right-linear" data-inline="false"></span>
+  </a>
+						
+
+					
+					
+					<div
+						class="absolute right-0 top-1/2 -translate-y-1/2 w-1/2 h-full hidden lg:flex items-center justify-center"
+					>
+						<div class="relative w-full h-full max-w-2xl">
+							<div class="absolute inset-0 flex items-center justify-center">
+								<div
+									class="w-80 h-80 rounded-3xl bg-gradient-to-br from-primary/30 to-secondary/20 backdrop-blur-xl border border-primary/20 shadow-2xl shadow-primary/30 rotate-12 animate-pulse"
+								/>
+								<div
+									style="animation-delay: 0.5s;"
+									class="absolute w-72 h-72 rounded-3xl bg-gradient-to-br from-secondary/40 to-primary/30 backdrop-blur-xl border border-secondary/30 shadow-2xl shadow-secondary/30 -rotate-6 animate-pulse"
+								/>
+								<div
+									style="animation-delay: 1s;"
+									class="absolute w-64 h-64 rounded-3xl bg-gradient-to-br from-primary/50 to-secondary/40 backdrop-blur-xl border border-primary/40 shadow-2xl shadow-primary/40 rotate-3 animate-pulse"
+								/>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+			
+			
+<section id="about" class="py-24 px-6 lg:px-12" style="background-color: #d4f1dc;">
+				<div class="max-w-5xl mx-auto text-center">
+					<div
+						class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 text-primary text-sm font-semibold uppercase tracking-wide mb-8"
+					>
+						About Vorathel
+					</div>
+					<h2 class="text-5xl lg:text-6xl font-bold font-heading text-black mb-8 leading-tight">
+						Our mission is simple:
+						<br>
+						<span class="text-primary">Build intelligent systems that elevate businesses.</span>
+					</h2>
+					<p class="text-xl text-gray-600 leading-relaxed max-w-3xl mx-auto mb-12">
+						We're a team of engineers, designers, and strategists who believe in the power of
+						technology to transform industries. From AI-driven automation to scalable web platforms,
+						we craft solutions that drive real growth.
+					</p>
+					<div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16">
+<div class="text-center">
+  <div class="text-5xl font-bold text-primary font-heading mb-2" data-target="98" data-suffix="%">0</div>
+  <div class="text-sm text-gray-600 uppercase tracking-wide">Client Satisfaction</div>
+</div>
+
+<div class="text-center">
+  <div class="text-5xl font-bold text-primary font-heading mb-2" data-target="120" data-suffix="+">0</div>
+  <div class="text-sm text-gray-600 uppercase tracking-wide">Projects Delivered</div>
+</div>
+
+<div class="text-center">
+<div class="text-5xl font-bold text-primary font-heading mb-2" data-target="24" data-suffix="/7">0</div>
+  <div class="text-sm text-gray-600 uppercase tracking-wide">Support Available</div>
+</div>
+					</div>
+				</div>
+			</section>
+			
+
+<section id="services" class="py-24 px-6 lg:px-12 bg-white relative">
+	<div class="max-w-7xl mx-auto">
+		<div class="text-center mb-16">
+			<div
+				class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 text-primary text-sm font-semibold uppercase tracking-wide mb-4"
+			>
+				Our Services
+			</div>
+			<h2 class="text-5xl lg:text-6xl font-bold font-heading text-black mb-6">
+				What We Build
+			</h2>
+			<p class="text-xl text-gray-600 max-w-3xl mx-auto">
+				Empowering businesses with innovative digital solutions, creative designs, and intelligent tools to thrive in a competitive world.
+			</p>
+		</div>
+		<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+			<div
+				class="group relative p-8 rounded-3xl bg-white border border-gray-100 hover:border-primary/30 transition-all duration-500 hover:-translate-y-2 shadow-lg hover:shadow-2xl hover:shadow-primary/20"
+			>
+				<div
+					class="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity rounded-3xl"
+				/>
+				<div class="relative">
+					<div
+						class="size-16 rounded-2xl bg-gradient-to-br from-primary/20 to-primary/5 flex items-center justify-center mb-6 group-hover:shadow-lg group-hover:shadow-primary/30 transition-shadow"
+					>
+						<iconify-icon icon="mdi:web" class="text-primary size-8"></iconify-icon>
+					</div>
+					<h3 class="text-xl font-bold text-black mb-3 font-heading">
+						Web & App Development
+					</h3>
+					<p class="text-sm text-gray-600 leading-relaxed">
+						Building responsive websites and mobile apps with modern technologies for seamless user experiences.
+					</p>
+				</div>
+			</div>
+
+			<div
+				class="group relative p-8 rounded-3xl bg-white border border-gray-100 hover:border-primary/30 transition-all duration-500 hover:-translate-y-2 shadow-lg hover:shadow-2xl hover:shadow-primary/20"
+			>
+				<div
+					class="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity rounded-3xl"
+				/>
+				<div class="relative">
+					<div
+						class="size-16 rounded-2xl bg-gradient-to-br from-primary/20 to-primary/5 flex items-center justify-center mb-6 group-hover:shadow-lg group-hover:shadow-primary/30 transition-shadow"
+					>
+						<iconify-icon icon="mdi:application" class="text-primary size-8"></iconify-icon>
+					</div>
+					<h3 class="text-xl font-bold text-black mb-3 font-heading">
+						Software Development
+					</h3>
+					<p class="text-sm text-gray-600 leading-relaxed">
+						Creating robust and scalable software solutions tailored to your business needs and goals.
+					</p>
+				</div>
+			</div>
+
+			<div
+				class="group relative p-8 rounded-3xl bg-white border border-gray-100 hover:border-primary/30 transition-all duration-500 hover:-translate-y-2 shadow-lg hover:shadow-2xl hover:shadow-primary/20"
+			>
+				<div
+					class="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity rounded-3xl"
+				/>
+				<div class="relative">
+					<div
+						class="size-16 rounded-2xl bg-gradient-to-br from-primary/20 to-primary/5 flex items-center justify-center mb-6 group-hover:shadow-lg group-hover:shadow-primary/30 transition-shadow"
+					>
+						<iconify-icon icon="mdi:palette" class="text-primary size-8"></iconify-icon>
+					</div>
+					<h3 class="text-xl font-bold text-black mb-3 font-heading">
+						Graphics & Brand Designing
+					</h3>
+					<p class="text-sm text-gray-600 leading-relaxed">
+						Crafting unique brand identities, logos, and creative visuals that leave a lasting impression.
+					</p>
+				</div>
+			</div>
+
+			<div
+				class="group relative p-8 rounded-3xl bg-white border border-gray-100 hover:border-primary/30 transition-all duration-500 hover:-translate-y-2 shadow-lg hover:shadow-2xl hover:shadow-primary/20"
+			>
+				<div
+					class="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity rounded-3xl"
+				/>
+				<div class="relative">
+					<div
+						class="size-16 rounded-2xl bg-gradient-to-br from-primary/20 to-primary/5 flex items-center justify-center mb-6 group-hover:shadow-lg group-hover:shadow-primary/30 transition-shadow"
+					>
+						<iconify-icon icon="mdi:video" class="text-primary size-8"></iconify-icon>
+					</div>
+					<h3 class="text-xl font-bold text-black mb-3 font-heading">
+						Video Editing / Motion Graphics
+					</h3>
+					<p class="text-sm text-gray-600 leading-relaxed">
+						Producing high-quality videos and motion graphics that engage audiences and elevate your content.
+					</p>
+				</div>
+			</div>
+
+			<div
+				class="group relative p-8 rounded-3xl bg-white border border-gray-100 hover:border-primary/30 transition-all duration-500 hover:-translate-y-2 shadow-lg hover:shadow-2xl hover:shadow-primary/20"
+			>
+				<div
+					class="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity rounded-3xl"
+				/>
+				<div class="relative">
+					<div
+						class="size-16 rounded-2xl bg-gradient-to-br from-primary/20 to-primary/5 flex items-center justify-center mb-6 group-hover:shadow-lg group-hover:shadow-primary/30 transition-shadow"
+					>
+						<iconify-icon icon="mdi:bullhorn" class="text-primary size-8"></iconify-icon>
+					</div>
+					<h3 class="text-xl font-bold text-black mb-3 font-heading">
+						Digital Marketing
+					</h3>
+					<p class="text-sm text-gray-600 leading-relaxed">
+						Driving growth and visibility with tailored marketing strategies, SEO, and campaigns that convert.
+					</p>
+				</div>
+			</div>
+
+			<div
+				class="group relative p-8 rounded-3xl bg-white border border-gray-100 hover:border-primary/30 transition-all duration-500 hover:-translate-y-2 shadow-lg hover:shadow-2xl hover:shadow-primary/20"
+			>
+				<div
+					class="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity rounded-3xl"
+				/>
+				<div class="relative">
+					<div
+						class="size-16 rounded-2xl bg-gradient-to-br from-primary/20 to-primary/5 flex items-center justify-center mb-6 group-hover:shadow-lg group-hover:shadow-primary/30 transition-shadow"
+					>
+						<iconify-icon icon="mdi:account-group" class="text-primary size-8"></iconify-icon>
+					</div>
+					<h3 class="text-xl font-bold text-black mb-3 font-heading">
+						Social Media Management
+					</h3>
+					<p class="text-sm text-gray-600 leading-relaxed">
+						Managing and growing your social platforms with engaging content, strategy, and analytics.
+					</p>
+				</div>
+			</div>
+
+			<div
+				class="group relative p-8 rounded-3xl bg-white border border-gray-100 hover:border-primary/30 transition-all duration-500 hover:-translate-y-2 shadow-lg hover:shadow-2xl hover:shadow-primary/20"
+			>
+				<div
+					class="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity rounded-3xl"
+				/>
+				<div class="relative">
+					<div
+						class="size-16 rounded-2xl bg-gradient-to-br from-primary/20 to-primary/5 flex items-center justify-center mb-6 group-hover:shadow-lg group-hover:shadow-primary/30 transition-shadow"
+					>
+						<iconify-icon icon="mdi:robot" class="text-primary size-8"></iconify-icon>
+					</div>
+					<h3 class="text-xl font-bold text-black mb-3 font-heading">
+						AI Business Tools
+					</h3>
+					<p class="text-sm text-gray-600 leading-relaxed">
+						Intelligent automation and AI solutions to optimize business processes and boost productivity.
+					</p>
+				</div>
+			</div>
+
+		</div>
+	</div>
+</section>
+
+<section id="why"
+	class="py-24 px-6 lg:px-12 bg-gradient-to-br from-[#065A2D] via-primary to-[#0a1810] relative overflow-hidden"
+>
+	<div
+		class="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-10 pointer-events-none mix-blend-overlay"
+	/>
+	<div class="max-w-7xl mx-auto relative z-10">
+		<div class="text-center mb-16">
+			<div
+				class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 text-white text-sm font-semibold uppercase tracking-wide mb-4 backdrop-blur-sm"
+			>
+				Why Choose Us
+			</div>
+			<h2 class="text-5xl lg:text-6xl font-bold font-heading text-white mb-6">
+				Why Choose VORATHEL
+			</h2>
+			<p class="text-xl text-gray-200 max-w-3xl mx-auto">
+				We combine technical excellence with strategic thinking to deliver results that matter.
+			</p>
+		</div>
+		<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+			<!-- Original Features -->
+			<div
+				class="p-8 rounded-3xl bg-white/10 backdrop-blur-md border border-white/20 hover:bg-white/15 transition-all duration-300 hover:-translate-y-1"
+			>
+				<div class="size-14 rounded-2xl bg-white/20 flex items-center justify-center mb-6">
+					<iconify-icon icon="solar:settings-bold" class="text-white size-7"></iconify-icon>
+				</div>
+				<h3 class="text-xl font-bold text-white mb-3 font-heading">Precision Engineering</h3>
+				<p class="text-sm text-gray-200 leading-relaxed">
+					Every line of code, every design decision is crafted with meticulous attention to detail.
+				</p>
+			</div>
+
+			<div
+				class="p-8 rounded-3xl bg-white/10 backdrop-blur-md border border-white/20 hover:bg-white/15 transition-all duration-300 hover:-translate-y-1"
+			>
+				<div class="size-14 rounded-2xl bg-white/20 flex items-center justify-center mb-6">
+					<iconify-icon icon="solar:graph-up-bold" class="text-white size-7"></iconify-icon>
+				</div>
+				<h3 class="text-xl font-bold text-white mb-3 font-heading">Scalable Solutions</h3>
+				<p class="text-sm text-gray-200 leading-relaxed">
+					Built to grow with your business, from startup to enterprise scale.
+				</p>
+			</div>
+
+			<div
+				class="p-8 rounded-3xl bg-white/10 backdrop-blur-md border border-white/20 hover:bg-white/15 transition-all duration-300 hover:-translate-y-1"
+			>
+				<div class="size-14 rounded-2xl bg-white/20 flex items-center justify-center mb-6">
+					<iconify-icon icon="solar:chart-bold" class="text-white size-7"></iconify-icon>
+				</div>
+				<h3 class="text-xl font-bold text-white mb-3 font-heading">Data-Driven Decisions</h3>
+				<p class="text-sm text-gray-200 leading-relaxed">
+					Analytics and insights that inform every strategic move and optimization.
+				</p>
+			</div>
+
+			<div
+				class="p-8 rounded-3xl bg-white/10 backdrop-blur-md border border-white/20 hover:bg-white/15 transition-all duration-300 hover:-translate-y-1"
+			>
+				<div class="size-14 rounded-2xl bg-white/20 flex items-center justify-center mb-6">
+					<iconify-icon icon="solar:user-heart-bold" class="text-white size-7"></iconify-icon>
+				</div>
+				<h3 class="text-xl font-bold text-white mb-3 font-heading">Client-Centered Design</h3>
+				<p class="text-sm text-gray-200 leading-relaxed">
+					Your vision, your goals, your success—we're here to make it happen.
+				</p>
+			</div>
+
+			<!-- New Premium Features -->
+			<div
+				class="p-8 rounded-3xl bg-white/10 backdrop-blur-md border border-white/20 hover:bg-white/15 transition-all duration-300 hover:-translate-y-1"
+			>
+				<div class="size-14 rounded-2xl bg-white/20 flex items-center justify-center mb-6">
+					<iconify-icon icon="solar:rocket-bold" class="text-white size-7"></iconify-icon>
+				</div>
+				<h3 class="text-xl font-bold text-white mb-3 font-heading">Rapid Execution</h3>
+				<p class="text-sm text-gray-200 leading-relaxed">
+					Delivering your projects swiftly without compromising on quality or precision.
+				</p>
+			</div>
+
+			<div
+				class="p-8 rounded-3xl bg-white/10 backdrop-blur-md border border-white/20 hover:bg-white/15 transition-all duration-300 hover:-translate-y-1"
+			>
+				<div class="size-14 rounded-2xl bg-white/20 flex items-center justify-center mb-6">
+					<iconify-icon icon="solar:paint-bucket-bold" class="text-white size-7"></iconify-icon>
+				</div>
+				<h3 class="text-xl font-bold text-white mb-3 font-heading">Clean & Modern Designs</h3>
+				<p class="text-sm text-gray-200 leading-relaxed">
+					Elegant and contemporary designs crafted to make your brand stand out effortlessly.
+				</p>
+			</div>
+
+			<div
+				class="p-8 rounded-3xl bg-white/10 backdrop-blur-md border border-white/20 hover:bg-white/15 transition-all duration-300 hover:-translate-y-1"
+			>
+				<div class="size-14 rounded-2xl bg-white/20 flex items-center justify-center mb-6">
+					<iconify-icon icon="solar:wallet-bold" class="text-white size-7"></iconify-icon>
+				</div>
+				<h3 class="text-xl font-bold text-white mb-3 font-heading">Premium Value</h3>
+				<p class="text-sm text-gray-200 leading-relaxed">
+					High-quality solutions designed to maximize your investment and deliver lasting impact.
+				</p>
+			</div>
+
+			<div
+				class="p-8 rounded-3xl bg-white/10 backdrop-blur-md border border-white/20 hover:bg-white/15 transition-all duration-300 hover:-translate-y-1"
+			>
+				<div class="size-14 rounded-2xl bg-white/20 flex items-center justify-center mb-6">
+					<iconify-icon icon="solar:graph-up-bold" class="text-white size-7"></iconify-icon>
+				</div>
+				<h3 class="text-xl font-bold text-white mb-3 font-heading">Results-Driven Approach</h3>
+				<p class="text-sm text-gray-200 leading-relaxed">
+					Focused strategies and actionable insights that consistently achieve measurable outcomes.
+				</p>
+			</div>
+
+		</div>
+	</div>
+</section>
+
+			
+
+			
+			
+<section id="testimonial" class="relative py-24 bg-[#e1bfff]/10 overflow-hidden">
+  <!-- Section Header -->
+  <div class="text-center mb-12">
+    <span class="inline-flex items-center px-6 py-2 rounded-full bg-[#065A2D]/20 text-[#065A2D] text-sm font-semibold uppercase tracking-wide">
+      Client Voices
+    </span>
+    <h3 class="mt-6 text-4xl lg:text-5xl font-bold text-[#065A2D]">
+      Our Success Stories
+    </h2>
+  </div>
+
+  <!-- Scrollable container -->
+  <div class="relative overflow-x-auto scrollbar-hide">
+    <div id="testimonial-scroll" class="flex gap-6 cursor-grab">
+      
+      <!-- Testimonial Card 1 -->
+      <div class="flex-shrink-0 w-80 bg-white/70 backdrop-blur-md rounded-2xl p-6 shadow-lg border border-white/30">
+        <p class="text-gray-800 mb-4">
+          “Working with Vorathel felt like partnering with an in-house team. Their software solution didn’t just work — it elevated how we operate. The attention to detail was honestly refreshing."
+        <p class="italic text-[#065A2D] font-semibold">– David Eniagbala <br>CEO, Dennytech digital academy</p>
+      </div>
+
+      <!-- Testimonial Card 2 -->
+      <div class="flex-shrink-0 w-80 bg-white/70 backdrop-blur-md rounded-2xl p-6 shadow-lg border border-white/30">
+        <p class="text-gray-800 mb-4">
+"Their digital marketing strategy wasn’t loud — it was intelligent. We saw real engagement, real conversions, and a brand presence that finally felt intentional."
+        </p>
+        <p class="italic text-[#065A2D] font-semibold">– Stephanie Nguyen <br>Marketing Lead – Orbit Media</p>
+      </div>
+
+      <!-- Testimonial Card 3 -->
+      <div class="flex-shrink-0 w-80 bg-white/70 backdrop-blur-md rounded-2xl p-6 shadow-lg border border-white/30">
+        <p class="text-gray-800 mb-4">
+          "Vorathel doesn’t just build — they think. Every decision was backed by logic, experience, and care. This is rare in today’s tech space"
+        </p>
+        <p class="italic text-[#065A2D] font-semibold">– Samuel Adeyemi <br> CEO – GrowthHive</p>
+      </div>
+      
+            <div class="flex-shrink-0 w-80 bg-white/70 backdrop-blur-md rounded-2xl p-6 shadow-lg border border-white/30">
+        <p class="text-gray-800 mb-4">
+"For about a year now, I've had business with their Brand design services and to be very honest, I've not had issues of any sort, lookinh forward to explore other services of theirs"
+        </p>
+        <p class="italic text-[#065A2D] font-semibold">– Engr Ayodeji Akinlolu<br>CEO, Engr Ayodeji Consults</p>
+      </div>
+
+      <!-- Testimonial Card 4 -->
+      <div class="flex-shrink-0 w-80 bg-white/70 backdrop-blur-md rounded-2xl p-6 shadow-lg border border-white/30">
+        <p class="text-gray-800 mb-4">
+          "From web development to AI visual editing, Vorathel delivered clarity where others delivered confusion. And the pricing? Shockingly fair for this level of execution.”
+        </p>
+        <p class="italic text-[#065A2D] font-semibold">– Senior healthcare officer <br> Mubocare Surrogacy</p>
+      </div>
+
+    </div>
+  </div>
+  
+<!-- Horizontal Drag Indicator -->
+<div class="flex justify-center mt-6">
+  <div class="flex flex-col items-center animate-bounce">
+    <!-- Hand pointing horizontally -->
+    <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 text-[#065A2D]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M4 12h16m0 0l-4-4m4 4l-4 4" />
+    </svg>
+    <p class="text-sm text-[#065A2D] mt-1">Drag to scroll</p>
+  </div>
+</div>
+</section>
+
+<!-- Tailwind + JS for manual drag scroll -->
+<script>
+const slider = document.getElementById('testimonial-scroll');
+let isDown = false;
+let startX;
+let scrollLeft;
+
+slider.addEventListener('mousedown', (e) => {
+  isDown = true;
+  slider.classList.add('cursor-grabbing');
+  startX = e.pageX - slider.offsetLeft;
+  scrollLeft = slider.scrollLeft;
+});
+
+slider.addEventListener('mouseleave', () => {
+  isDown = false;
+  slider.classList.remove('cursor-grabbing');
+});
+
+slider.addEventListener('mouseup', () => {
+  isDown = false;
+  slider.classList.remove('cursor-grabbing');
+});
+
+slider.addEventListener('mousemove', (e) => {
+  if(!isDown) return;
+  e.preventDefault();
+  const x = e.pageX - slider.offsetLeft;
+  const walk = (x - startX) * 2; //scroll-fast
+  slider.scrollLeft = scrollLeft - walk;
+});
+</script>
+
+<style>
+/* Hide default scrollbar */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+</style>
+
+<section id="faq" class="bg-gray-100 py-12 md:py-16 px-5 md:px-20">
+  <div class="max-w-4xl mx-auto">
+    <!-- Header -->
+    <div class="text-center mb-12">
+      <h2 class="text-4xl font-bold text-gray-800 opacity-0 transform translate-y-10 faq-title">Frequently Asked Questions</h2>
+      <p class="text-gray-700 mt-4 opacity-0 transform translate-y-10 faq-title">Everything you need to know about Vorathel’s services.</p>
+    </div>
+
+  
+    <div class="space-y-6">
+      <!-- FAQ 2 - Dark Green -->
+      <div class="faq-card rounded-2xl backdrop-blur-md shadow-lg overflow-hidden opacity-0 transform translate-y-10" style="background-color:#064E3B;">
+        <button class="w-full px-6 py-4 flex justify-between items-center faq-button">
+          <span class="text-white font-medium">1. What services does Vorathel offer?</span>
+          <svg class="w-6 h-6 text-white transition-transform duration-300 transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+          </svg>
+        </button>
+        <div class="faq-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
+          <p class="px-6 py-4 text-white">
+            Vorathel delivers end-to-end digital solutions including web and software engineering, brand identity systems, visual communication, product design, and digital media production. We work with businesses looking to build credibility, scale operations, and dominate digitally.
+          </p>
+        </div>
+      </div>
+
+      <!-- FAQ 2 - Light Green -->
+      <div class="faq-card rounded-2xl backdrop-blur-md shadow-lg overflow-hidden opacity-0 transform translate-y-10" style="background-color:#4ADE80;">
+        <button class="w-full px-6 py-4 flex justify-between items-center faq-button">
+          <span class="text-gray-900 font-medium">2. Who is Vorathel best suited for?</span>
+          <svg class="w-6 h-6 text-gray-900 transition-transform duration-300 transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+          </svg>
+        </button>
+        <div class="faq-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
+          <p class="px-6 py-4 text-gray-900">
+            We work best with startups, growing businesses, founders, organizations, and brands that value quality, structure, and long-term growth over quick fixes or generic solutions.
+          </p>
+        </div>
+      </div>
+
+      <!-- FAQ 3 - Dark Green -->
+      <div class="faq-card rounded-2xl backdrop-blur-md shadow-lg overflow-hidden opacity-0 transform translate-y-10" style="background-color:#064E3B;">
+        <button class="w-full px-6 py-4 flex justify-between items-center faq-button">
+          <span class="text-white font-medium">3. How does your process work?</span>
+          <svg class="w-6 h-6 text-white transition-transform duration-300 transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+          </svg>
+        </button>
+        <div class="faq-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
+          <p class="px-6 py-4 text-white">
+            Our process is structured into discovery, strategy, design, development, testing, and deployment. Every project begins with understanding your business goals before translating them into a scalable digital solution.
+          </p>
+        </div>
+      </div>
+
+      <!-- FAQ 4 - Light Green -->
+      <div class="faq-card rounded-2xl backdrop-blur-md shadow-lg overflow-hidden opacity-0 transform translate-y-10" style="background-color:#4ADE80;">
+        <button class="w-full px-6 py-4 flex justify-between items-center faq-button">
+          <span class="text-gray-900 font-medium">4. How much do your services cost?</span>
+          <svg class="w-6 h-6 text-gray-900 transition-transform duration-300 transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+          </svg>
+        </button>
+        <div class="faq-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
+          <p class="px-6 py-4 text-gray-900">
+            Pricing depends on project scope, complexity, timelines, and required deliverables. We do not offer one-size-fits-all pricing. After an initial consultation, we provide a custom proposal aligned with your goals and budget.
+          </p>
+        </div>
+      </div>
+
+      <!-- FAQ 5 - Dark Green -->
+      <div class="faq-card rounded-2xl backdrop-blur-md shadow-lg overflow-hidden opacity-0 transform translate-y-10" style="background-color:#064E3B;">
+        <button class="w-full px-6 py-4 flex justify-between items-center faq-button">
+          <span class="text-white font-medium">5. Do you offer fixed packages or custom pricing?</span>
+          <svg class="w-6 h-6 text-white transition-transform duration-300 transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+          </svg>
+        </button>
+        <div class="faq-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
+          <p class="px-6 py-4 text-white">
+            We primarily work on custom pricing to ensure every client receives solutions tailored to their needs. However, select services may have baseline starting prices depending on project type.
+          </p>
+        </div>
+      </div>
+      
+      
+            <!-- FAQ 6 - Light Green -->
+      <div class="faq-card rounded-2xl backdrop-blur-md shadow-lg overflow-hidden opacity-0 transform translate-y-10" style="background-color:#4ADE80;">
+        <button class="w-full px-6 py-4 flex justify-between items-center faq-button">
+          <span class="text-gray-900 font-medium">6. How long does a typical project take?</span>
+          <svg class="w-6 h-6 text-gray-900 transition-transform duration-300 transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+          </svg>
+        </button>
+        <div class="faq-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
+          <p class="px-6 py-4 text-gray-900">
+            Project timelines vary based on scope.
+• Brand and visual systems: 1–3 weeks
+• Websites and platforms: 2–6 weeks
+• Larger digital infrastructures: project-dependent
+Timelines are always agreed upon before work begins.
+          </p>
+        </div>
+      </div>
+
+      <!-- FAQ 7 - Dark Green -->
+      <div class="faq-card rounded-2xl backdrop-blur-md shadow-lg overflow-hidden opacity-0 transform translate-y-10" style="background-color:#064E3B;">
+        <button class="w-full px-6 py-4 flex justify-between items-center faq-button">
+          <span class="text-white font-medium">7. Can Vorathel handle long-term or ongoing projects?</span>
+          <svg class="w-6 h-6 text-white transition-transform duration-300 transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+          </svg>
+        </button>
+        <div class="faq-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
+          <p class="px-6 py-4 text-white">
+            Absolutely. We offer retainer-based and long-term partnerships for brands that require continuous design, development, or digital support.
+          </p>
+        </div>
+      </div>
+
+      <!-- FAQ 8 - Light Green -->
+      <div class="faq-card rounded-2xl backdrop-blur-md shadow-lg overflow-hidden opacity-0 transform translate-y-10" style="background-color:#4ADE80;">
+        <button class="w-full px-6 py-4 flex justify-between items-center faq-button">
+          <span class="text-gray-900 font-medium">8. Do you provide revisions after delivery?</span>
+          <svg class="w-6 h-6 text-gray-900 transition-transform duration-300 transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+          </svg>
+        </button>
+        <div class="faq-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
+          <p class="px-6 py-4 text-gray-900">
+            Yes. Each project includes a defined number of revisions depending on scope. Additional revisions or extended support can be arranged if needed.
+          </p>
+        </div>
+      </div>
+
+      <!-- FAQ 9 - Dark Green -->
+      <div class="faq-card rounded-2xl backdrop-blur-md shadow-lg overflow-hidden opacity-0 transform translate-y-10" style="background-color:#064E3B;">
+        <button class="w-full px-6 py-4 flex justify-between items-center faq-button">
+          <span class="text-white font-medium">9. How do I get started with Vorathel?</span>
+          <svg class="w-6 h-6 text-white transition-transform duration-300 transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+          </svg>
+        </button>
+        <div class="faq-content max-h-0 overflow-hidden transition-all duration-500 ease-in-out">
+          <p class="px-6 py-4 text-white">
+            Simply contact us via the "Get started" button on our website , via email <strong>vorathelagency@gmail.com</strong>  or direct media handles. We’ll schedule a discovery session, assess your needs, and guide you through the next steps.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+        <p class="text-gray-700 mt-4 opacity-0 transform translate-y-10 faq-title">Still have questions? Let’s discuss your project and create a solution tailored to your goals.</p>
+
+    </div>
+  </div>
+</section>
+
+<section
+  class="py-32 px-6 lg:px-12 bg-gradient-to-br from-[#065A2D] via-primary to-[#0a1810] relative overflow-hidden"
+>
+  <!-- Noise Overlay -->
+  <div
+    class="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-10 pointer-events-none mix-blend-overlay"
+  ></div>
+
+  <!-- Glow Effects -->
+  <div class="absolute inset-0 overflow-hidden pointer-events-none">
+    <div
+      class="absolute top-[30%] right-[20%] w-96 h-96 rounded-full bg-white/5 blur-[120px] animate-pulse"
+    ></div>
+    <div
+      style="animation-delay: 1s;"
+      class="absolute bottom-[20%] left-[10%] w-80 h-80 rounded-full bg-secondary/20 blur-[100px] animate-pulse"
+    ></div>
+  </div>
+
+  <!-- Content -->
+  <div class="max-w-5xl mx-auto text-center relative z-10">
+    <h2
+      class="text-5xl md:text-6xl lg:text-7xl font-bold font-heading text-white mb-8 leading-tight"
+    >
+      Let’s Build<br />Something Big.
+    </h2>
+
+    <p class="text-xl md:text-2xl text-gray-200 mb-12 max-w-2xl mx-auto">
+      Ready to transform your business with intelligent technology? Let’s talk.
+    </p>
+
+    <!-- WhatsApp CTA Button -->
+    <a
+      href="https://wa.me/2347073743543?text=Hello%20Vorathel%20Agency"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="group inline-flex items-center justify-center gap-3 px-12 py-6 bg-white text-primary font-bold text-xl rounded-2xl overflow-hidden shadow-[0_0_40px_rgba(255,255,255,0.3)] transition-all hover:shadow-[0_0_60px_rgba(255,255,255,0.5)] hover:scale-105 active:scale-100"
+    >
+      <!-- Shine Animation -->
+      <span
+        class="absolute inset-0 bg-gradient-to-r from-transparent via-white/40 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-700"
+      ></span>
+
+      <span class="relative flex items-center gap-3">
+        Work With Vorathel
+        <iconify-icon
+          icon="solar:arrow-right-linear"
+          class="size-6 group-hover:translate-x-1 transition-transform"
+        ></iconify-icon>
+      </span>
+    </a>
+  </div>
+</section>
+
+<!-- Tailwind + JS -->
+<script>
+  // Accordion
+  const buttons = document.querySelectorAll(".faq-button");
+  buttons.forEach(btn => {
+    btn.addEventListener("click", () => {
+      const content = btn.nextElementSibling;
+      const icon = btn.querySelector("svg");
+
+      if(content.style.maxHeight){
+        content.style.maxHeight = null;
+        icon.classList.remove("rotate-180");
+      } else {
+        document.querySelectorAll(".faq-content").forEach(c => c.style.maxHeight = null);
+        document.querySelectorAll(".faq-button svg").forEach(i => i.classList.remove("rotate-180"));
+        content.style.maxHeight = content.scrollHeight + "px";
+        icon.classList.add("rotate-180");
+      }
+    });
+  });
+
+  // Scroll Animation
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting){
+        entry.target.classList.add('opacity-100','translate-y-0');
+        entry.target.classList.remove('opacity-0','translate-y-10');
+      }
+    });
+  }, { threshold: 0.2 });
+
+  document.querySelectorAll('.faq-card, .faq-title').forEach(el => observer.observe(el));
+</script>
+
+<script>
+  window.addEventListener('load', () => {
+  const preloader = document.getElementById('preloader-wrapper');
+
+  // Minimum visible duration (optional)
+  const minDuration = 7000; // 3 seconds
+
+  setTimeout(() => {
+    preloader.classList.add('fade-out');
+    setTimeout(() => {
+      preloader.remove(); // remove wrapper + loader
+    }, 800); // fade duration
+  }, minDuration);
+});
+</script>
+
+
+
+
+
+
+
+
+
+<footer class="bg-black text-white py-12 px-6 lg:px-12 border-t border-primary/20">
+  <div class="max-w-7xl mx-auto">
+
+    <!-- Logo + Social -->
+    <div class="flex flex-col items-center gap-4 mb-8">
+      <img src="Vorathel2.png" alt="Vorathel Logo" class="h-15" />
+<div class="flex items-center gap-4 social-icons">
+  <a href="https://www.facebook.com/share/1DBWLWBDj4/" aria-label="Facebook">
+    <iconify-icon icon="mdi:facebook"></iconify-icon>
+  </a>
+
+  <a href="https://x.com/vorathelagency" aria-label="X">
+    <iconify-icon icon="mdi:twitter"></iconify-icon>
+  </a>
+
+  <a href="https://www.tiktok.com/@vorathel_agency?_r=1&_t=ZS-92Y25vWlfmf" aria-label="TikTok">
+    <iconify-icon icon="simple-icons:tiktok"></iconify-icon>
+  </a>
+
+  <a href="https://www.linkedin.com/posts/vorathel_vorathel-comingupstrong-activity-7409586794989584384-ZfFQ?utm_source=share&utm_medium=member_android&rcm=ACoAAEJCp-cB-reyu9ACn4RyPYjSqXzzyTTqiok" aria-label="LinkedIn">
+    <iconify-icon icon="mdi:linkedin"></iconify-icon>
+  </a>
+
+  <a href="https://www.instagram.com/vorathel_agency?igsh=cGwxcTZ1YTlxZ3l6" aria-label="Instagram">
+    <iconify-icon icon="mdi:instagram"></iconify-icon>
+  </a>
+</div>
+    </div>
+
+    <!-- Collapsible Menus -->
+    <div class="space-y-4">
+      
+      <!-- Services -->
+      <div class="footer-dropdown border-t border-gray-800">
+        <button class="w-full flex justify-between items-center py-3 text-left font-semibold text-white focus:outline-none" onclick="toggleDropdown(this)">
+          Services
+          <iconify-icon icon="mdi:chevron-down" class="text-white"></iconify-icon>
+        </button>
+<ul class="dropdown-content pl-4 pb-2 space-y-1 text-gray-400">
+          <li>Web Development</li>
+          <li>Software Development</li>
+          <li>UI/UX & Product Design</li>
+          <li>Graphics & Brand Identity</li>
+          <li>Video Editing & Motion Design</li>
+          <li>Business Automation</li>
+        </ul>
+      </div>
+
+      <!-- Solutions -->
+      <div class="footer-dropdown border-t border-gray-800">
+        <button class="w-full flex justify-between items-center py-3 text-left font-semibold text-white focus:outline-none" onclick="toggleDropdown(this)">
+          Solutions
+          <iconify-icon icon="mdi:chevron-down" class="text-white"></iconify-icon>
+        </button>
+        <ul class="dropdown-content pl-4 pb-2 space-y-1 text-gray-400">
+             <li>For Startups</li>
+          <li>For Businesses & SMEs</li>
+          <li>For Personal Brands</li>
+          <li>For Institutions & Organizations</li>
+        </ul>
+      </div>
+
+      <!-- Technology -->
+      <div class="footer-dropdown border-t border-gray-800">
+        <button class="w-full flex justify-between items-center py-3 text-left font-semibold text-white focus:outline-none" onclick="toggleDropdown(this)">
+          Technology
+          <iconify-icon icon="mdi:chevron-down" class="text-white"></iconify-icon>
+        </button>
+<ul class="dropdown-content pl-4 pb-2 space-y-1 text-gray-400">
+     <li>Our Tech Stack</li>
+          <li>Development Process</li>
+          <li>Performance & Scalability</li>
+          <li>Security & Reliability</li>
+        </ul>
+      </div>
+
+      <!-- Company -->
+      <div class="footer-dropdown border-t border-gray-800">
+        <button class="w-full flex justify-between items-center py-3 text-left font-semibold text-white focus:outline-none" onclick="toggleDropdown(this)">
+          Company
+          <iconify-icon icon="mdi:chevron-down" class="text-white"></iconify-icon>
+        </button>
+<ul class="dropdown-content pl-4 pb-2 space-y-1 text-gray-400">    <li>About Vorathel</li>
+          <li>Our Mission</li>
+          <li>Our Vision</li>
+          <li>Contact Us</li>
+        </ul>
+      </div>
+
+      <!-- Resources -->
+      <div class="footer-dropdown border-t border-gray-800">
+        <button class="w-full flex justify-between items-center py-3 text-left font-semibold text-white focus:outline-none" onclick="toggleDropdown(this)">
+          Resources
+          <iconify-icon icon="mdi:chevron-down" class="text-white"></iconify-icon>
+        </button>
+<ul class="dropdown-content pl-4 pb-2 space-y-1 text-gray-400">
+      <li>Blog / Insights</li>
+          <li>Design & Development Tips</li>
+          <li>FAQs</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Copyright -->
+    <div class="pt-8 border-t border-gray-800 text-center text-gray-500 text-sm mt-8">
+      © 2026 Vorathel. All rights reserved.
+    </div>
+    <!-- Footer Links -->
+    <div class="flex flex-wrap justify-center items-center gap-6 mt-4 text-gray-600 text-sm">
+      <a href="#" class="hover:text-[#065A2D] transition-colors">Privacy Policy</a>
+      <span class="text-gray-400">•</span>
+      <a href="#" class="hover:text-[#065A2D] transition-colors">Terms</a>
+      <span class="text-gray-400">•</span>
+      <a href="#" class="hover:text-[#065A2D] transition-colors">Cookie Preferences</a>
+      <span class="text-gray-400">•</span>
+      <a href="/code-of-conduct" class="hover:text-[#065A2D] transition-colors">Code of Conduct</a>
+    </div>
+
+  </div>
+</footer>
+
+<script>
+  function toggleDropdown(button) {
+    const ul = button.nextElementSibling;
+    ul.classList.toggle("hidden");
+  }
+</script>
+		</div>
+		
+<!-- ==================== Cookie Banner ==================== -->
+<!-- Overlay to block background interactions -->
+<div id="cookieOverlay" class="fixed inset-0 bg-black/50 z-40 hidden"></div>
+
+<!-- Cookie Banner -->
+<div id="cookieBanner" class="fixed bottom-5 left-1/2 transform -translate-x-1/2 max-w-xs w-[90%] sm:w-auto bg-white/20 backdrop-blur-md border border-white/30 shadow-lg rounded-xl p-5 space-y-4 opacity-0 translate-y-20 transition-all duration-700 z-50">
+  <!-- Close Button -->
+  <button id="closeCookie" class="absolute top-2 right-3 text-white font-bold text-lg hover:text-gray-200 transition">×</button>
+
+  <!-- Cookie Message -->
+  <p class="text-white text-sm">
+    We use cookies and similar technologies to enhance your experience on Vorathel, personalize content, analyze site usage, and provide tailored services to meet your needs. By accepting, you consent to our use of cookies. You can decline or manage your preferences at any time. Your privacy and data security are extremely important to us. Please make a choice to continue using the website.
+  </p>
+
+  <!-- Buttons -->
+  <div class="flex justify-end gap-3 flex-wrap">
+    <button id="declineCookie" class="bg-red-600 text-white px-4 py-2 rounded-lg hover:bg-red-700 transition">Decline</button>
+    <button id="acceptCookie" class="bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition">Accept</button>
+  </div>
+</div>
+
+<script>
+  const cookieBanner = document.getElementById('cookieBanner');
+  const cookieOverlay = document.getElementById('cookieOverlay');
+  const acceptBtn = document.getElementById('acceptCookie');
+  const declineBtn = document.getElementById('declineCookie');
+  const closeBtn = document.getElementById('closeCookie');
+
+  // Show banner and overlay on page load
+  window.addEventListener('load', () => {
+    setTimeout(() => {
+      cookieOverlay.classList.remove('hidden'); // show overlay
+      cookieBanner.classList.remove('opacity-0','translate-y-20');
+      cookieBanner.classList.add('opacity-100','translate-y-0');
+    }, 500); // slight delay for smooth animation
+  });
+
+  // Function to hide both banner and overlay
+  function closeCookie() {
+    cookieBanner.remove();
+    cookieOverlay.remove();
+  }
+
+  // Accept, Decline, Close buttons
+  acceptBtn.addEventListener('click', closeCookie);
+  declineBtn.addEventListener('click', closeCookie);
+  closeBtn.addEventListener('click', closeCookie);
+</script>
+
+
+
+
+
+
+
+
+	</body>
+
+
+<script>
+  const navbar = document.getElementById("navbar");
+  const logo = document.getElementById("navbar-logo");
+  const hamburgerBars = document.querySelectorAll(".hamburger-bar");
+  const desktopLinks = document.querySelectorAll(".lg\\:flex a");
+
+  window.addEventListener("scroll", () => {
+    if (window.scrollY > 50) {
+      /* ===== SCROLLED STATE ===== */
+      navbar.classList.remove("bg-transparent");
+      navbar.classList.add("bg-white", "shadow-md");
+
+      // DARK logo
+      logo.src = "Vorathel.png";
+
+      // Hamburger → dark green
+      hamburgerBars.forEach(bar => {
+        bar.style.backgroundColor = "#065A2D";
+      });
+
+      // Desktop links → dark
+      desktopLinks.forEach(link => {
+        link.classList.remove("text-white");
+        link.classList.add("text-gray-700");
+      });
+
+    } else {
+      /* ===== TOP / HERO STATE ===== */
+      navbar.classList.add("bg-transparent");
+      navbar.classList.remove("bg-white", "shadow-md");
+
+      // LIGHT logo
+      logo.src = "Vorathel2.png";
+
+      // Hamburger → light green
+      hamburgerBars.forEach(bar => {
+        bar.style.backgroundColor = "#68ff6f";
+      });
+
+      // Desktop links → white
+      desktopLinks.forEach(link => {
+        link.classList.add("text-white");
+        link.classList.remove("text-gray-700");
+      });
+    }
+  });
+</script>
+
+
+<script>
+const counters = document.querySelectorAll('[data-target]');
+
+counters.forEach(counter => {
+  const updateCount = () => {
+    const target = +counter.getAttribute('data-target');
+    const suffix = counter.getAttribute('data-suffix') || '';
+    const count = +counter.innerText.replace(/\D/g, ''); // remove any non-digit chars
+
+    const increment = target / 100; // adjust speed
+
+    if (count < target) {
+      counter.innerText = Math.ceil(count + increment) + suffix;
+      setTimeout(updateCount, 20); // smooth animation
+    } else {
+      counter.innerText = target + suffix;
+    }
+  };
+
+  // Trigger when in viewport
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        updateCount();
+        observer.unobserve(counter);
+      }
+    });
+  }, { threshold: 0.5 });
+
+  observer.observe(counter);
+});
+</script>
+
+<script>
+function toggleDropdown(button) {
+  const dropdown = button.closest(".footer-dropdown");
+
+  // Close other dropdowns (optional but premium)
+  document.querySelectorAll(".footer-dropdown").forEach(item => {
+    if (item !== dropdown) {
+      item.classList.remove("open");
+    }
+  });
+
+  // Toggle current
+  dropdown.classList.toggle("open");
+}
+</script>
+
+<script>
+function toggleMobileDropdown(button) {
+  const dropdown = button.closest(".mobile-dropdown");
+
+  // Optional: close others for clean UX
+  document.querySelectorAll(".mobile-dropdown").forEach(item => {
+    if (item !== dropdown) {
+      item.classList.remove("open");
+    }
+  });
+
+  dropdown.classList.toggle("open");
+}
+</script>
